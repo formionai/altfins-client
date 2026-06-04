@@ -1,0 +1,29 @@
+{
+  "name": "altfins-client",
+  "version": "1.0.0",
+  "description": "Lightweight, dependency-free Node.js client for the altFINS public v2 API — signals feed, screener trend scores, expert technical-analysis setups, and pattern success-rates. Extracted from the Formion AI trading terminal.",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "example": "node examples/basic.js"
+  },
+  "keywords": [
+    "altfins",
+    "crypto",
+    "trading",
+    "signals",
+    "technical-analysis",
+    "screener",
+    "chart-patterns",
+    "api-client"
+  ],
+  "author": "Formion AI (formion.ai)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/formion-ai/altfins-client"
+  }
+}
